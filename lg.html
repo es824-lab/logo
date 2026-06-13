@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LG 로고 변천사</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* [CSS 수정] 라디오 버튼은 숨깁니다 */
+        .logo-check {
+            display: none;
+        }
+
+        /* 전체 정렬을 위한 컨테이너 스타일 (필요시 style.css에 맞춰 조절) */
+        .logo-wrapper {
+            display: inline-block;
+            text-align: center;
+            vertical-align: top;
+        }
+
+        /* 클릭할 영역(label) 설정 - 이미지 박스를 감싸도록 만듭니다 */
+        .logo-label {
+            cursor: pointer;
+            display: block;
+        }
+
+        /* 연도 텍스트 기본 스타일 */
+        .logo-year {
+            display: block;
+            margin-top: 8px;
+            color: #333; /* 기본 상태는 어두운 회색 */
+            transition: color 0.2s ease;
+        }
+
+        /* 💡 핵심 CSS 1: 라디오 버튼이 체크되면, '바로 뒤 라벨' 속의 연도 글자를 LG 붉은색(#A50034)으로 변경 */
+        .logo-check:checked + .logo-label .logo-year {
+            color: #A50034;
+            font-weight: bold;
+        }
+
+        /* 💡 핵심 CSS 2: 라디오 버튼이 체크되면, '이미지 박스'의 테두리도 붉은색으로 강조해 가시성을 높입니다 */
+        .logo-check:checked + .logo-label .logo-box {
+            border: 2px solid #A50034;
+        }
+    </style>
+</head>
+<body>
+
+    <section id="lg">
+        <h2><span style="color: #A50034;">LG</span> </h2>
+        
+        <div class="timeline-container">
+            
+            <!-- 1947년 첫번째 로고 -->
+            <div class="logo-wrapper">
+                <input type="radio" name="lg_timeline" id="lg1947_1" class="logo-check">
+                <label for="lg1947_1" class="logo-label">
+                    <a href="lg1947.html" class="logo-link" target="_blank">
+                        <div class="logo-box">
+                            <img src="lg_19471.png" alt="LG 1947년 로고 1">
+                        </div>
+                    </a>
+                    <span class="logo-year">1947년 (1)</span>
+                </label>
+            </div>
+            
+            <span class="arrow">→</span>
+            
+            <!-- 1947년 두번째 로고 -->
+            <div class="logo-wrapper">
+                <input type="radio" name="lg_timeline" id="lg1947_2" class="logo-check">
+                <label for="lg1947_2" class="logo-label">
+                    <a href="lg19472.html" class="logo-link" target="_blank">
+                        <div class="logo-box">
+                            <img src="lg_1947.png" alt="LG 1947년 로고 2">
+                        </div>
+                    </a>
+                    <span class="logo-year">1947년 (2)</span>
+                </label>
+            </div>
+            
+            <span class="arrow">→</span>
+            
+            <!-- 1958년 로고 -->
+            <div class="logo-wrapper">
+                <input type="radio" name="lg_timeline" id="lg1958" class="logo-check">
+                <label for="lg1958" class="logo-label">
+                    <a href="lg1958.html" class="logo-link" target="_blank">
+                        <div class="logo-box">
+                            <img src="lg_1958.png" alt="LG 1958년 로고">
+                        </div>
+                    </a>
+                    <span class="logo-year">1958년</span>
+                </label>
+            </div>
+            
+            <span class="arrow">→</span>
+            
+            <!-- 1979년 로고 -->
+            <div class="logo-wrapper">
+                <input type="radio" name="lg_timeline" id="lg1979" class="logo-check">
+                <label for="lg1979" class="logo-label">
+                    <a href="lg1979.html" class="logo-link" target="_blank">
+                        <div class="logo-box">
+                            <img src="lg_1979.png" alt="LG 1979년 로고">
+                        </div>
+                    </a>
+                    <span class="logo-year">1979년</span>
+                </label>
+            </div>
+            
+            <span class="arrow">→</span>
+            
+            <!-- 1980년 로고 -->
+            <div class="logo-wrapper">
+                <input type="radio" name="lg_timeline" id="lg1980" class="logo-check">
+                <label for="lg1980" class="logo-label">
+                    <a href="lg1980.html" class="logo-link" target="_blank">
+                        <div class="logo-box">
+                            <img src="lg_1980.png" alt="LG 1980년 로고">
+                        </div>
+                    </a>
+                    <span class="logo-year">1980년</span>
+                </label>
+            </div>
+            
+            <span class="arrow">→</span>
+            
+            <!-- 1983년 로고 -->
+            <div class="logo-wrapper">
+                <input type="radio" name="lg_timeline" id="lg1983" class="logo-check">
+                <label for="lg1983" class="logo-label">
+                    <a href="lg1983.html" class="logo-link" target="_blank">
+                        <div class="logo-box">
+                            <img src="lg_1983.png" alt="LG 1983년 로고">
+                        </div>
+                    </a>
+                    <span class="logo-year">1983년</span>
+                </label>
+            </div>
+            
+            <span class="arrow">→</span>
+            
+            <!-- 1995년 로고 -->
+            <div class="logo-wrapper">
+                <input type="radio" name="lg_timeline" id="lg1995" class="logo-check">
+                <label for="lg1995" class="logo-label">
+                    <a href="lg1995.html" class="logo-link" target="_blank">
+                        <div class="logo-box">
+                            <img src="lg_1995.png" alt="LG 1995년 로고">
+                        </div>
+                    </a>
+                    <span class="logo-year">1995년</span>
+                </label>
+            </div>
+            
+            <span class="arrow">→</span>
+            
+            <!-- 2008년 로고 -->
+            <div class="logo-wrapper">
+                <input type="radio" name="lg_timeline" id="lg2008" class="logo-check">
+                <label for="lg2008" class="logo-label">
+                    <a href="lg2008.html" class="logo-link" target="_blank">
+                        <div class="logo-box">
+                            <img src="lg_2008.png" alt="LG 2008년 로고">
+                        </div>
+                    </a>
+                    <span class="logo-year">2008년</span>
+                </label>
+            </div>
+            
+            <span class="arrow">→</span>
+            
+            <!-- 2014년 현재 로고 -->
+            <div class="logo-wrapper">
+                <input type="radio" name="lg_timeline" id="lg2014" class="logo-check">
+                <label for="lg2014" class="logo-label">
+                    <a href="lg2014.html" class="logo-link" target="_blank">
+                        <div class="logo-box">
+                            <img src="lg_2014.png" alt="LG 현재 로고">
+                        </div>
+                    </a>
+                    <span class="logo-year">2014년~</span>
+                </label>
+            </div>
+        </div>
+        
+        <br><br>
+        <a href="index.html" class="btn-home">← 홈으로 돌아가기</a>
+    </section>
+
+</body>
+</html>

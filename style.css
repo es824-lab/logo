@@ -1,0 +1,160 @@
+/* ==========================================
+   [공통 스타일] 초기화 및 스크롤 설정
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth; /* 부드러운 스크롤 */
+    background-color: #0a0a0c; /* 전체 올블랙 배경 */
+}
+
+body {
+    width: 100%;
+    color: #ffffff;
+}
+
+section {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 60px 40px;
+    background-color: #0a0a0c;
+}
+
+/* ==========================================
+   [1페이지] MAIN PORTAL (메인 메뉴)
+   ========================================== */
+#page-home {
+    background-color: #0b0b0e;
+    height: 100vh;
+}
+
+#page-home h1 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    color: #646470;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+#page-home ul {
+    list-style: none;
+    text-align: center;
+}
+
+#page-home li {
+    margin: 15px 0;
+}
+
+#page-home a {
+    font-size: 4.5rem;
+    font-weight: 900;
+    letter-spacing: -2px;
+    color: #222226;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    display: inline-block;
+}
+
+/* 🎨 메인 링크 호버 효과 (1.삼성 / 2.LG / 3.SK) */
+#page-home li:nth-child(1) a:hover { 
+    color: #0043ff; 
+    text-shadow: 0 0 25px rgba(0, 67, 255, 0.6); 
+} 
+
+#page-home li:nth-child(2) a:hover { 
+    color: #a50034; 
+    text-shadow: 0 0 25px rgba(165, 0, 52, 0.7); 
+} 
+
+#page-home li:nth-child(3) a:hover { 
+    color: #ff5a00; 
+    text-shadow: 0 0 25px rgba(255, 90, 0, 0.8); 
+} 
+
+
+/* ==========================================
+   [상세 페이지] 공통 레이아웃 및 화살표 스타일
+   ========================================== */
+.timeline-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    max-width: 1200px;
+    flex-wrap: wrap;
+}
+
+/* 화살표 스타일 및 여백 정렬 */
+.timeline-container .arrow {
+    font-size: 2rem;
+    color: #3a3a44;
+    user-select: none; 
+}
+
+/* 독립된 로고 박스 공통 베이스 설정 */
+.logo-box {
+    width: 260px;
+    height: 160px;
+    background-color: #121216;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.logo-box img {
+    max-width: 100%;
+}
+
+/* 홈으로 돌아가기 버튼 공통 베이스 설정 */
+.btn-home {
+    margin-top: 60px;
+    font-size: 1.1rem;
+    color: #646470;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 10px 20px;
+    border: 1px solid transparent;
+}
+
+/* 로고 박스를 감싸는 링크 태그 초기화 */
+.logo-link {
+    text-decoration: none;
+    display: inline-block;
+}
+
+
+/* ==========================================
+   💙 [SAMSUNG 상세 스타일] 💙
+   ========================================== */
+#samsung h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    color: #0043ff; /* 삼성 블루 글자 */
+    text-shadow: 0 0 20px rgba(0, 67, 255, 0.5); 
+}
+
+#samsung .logo-box {
+    border: 1px
+
+
+    
